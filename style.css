@@ -1,0 +1,131 @@
+html, body{
+    background-color: #252525;
+    color: #fff;
+    margin: 0;
+}
+
+.right{
+    float: right;
+}
+
+.left{
+    float: left;
+}
+
+.clear{
+    clear: both;
+}
+
+#top_section{
+    height: 48%;
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 135px;
+}
+
+#top_section button{
+    margin: 10px;
+    padding: 5px, 10px;
+    background-color: #fff;
+    color: #252525;
+    font-size: 20px;
+    height: 30px;
+    width: 90px;
+}
+
+#top_section p{
+    margin-right: 10px;
+}
+
+#num-section{
+    position: relative;
+    z-index: -1;
+}
+
+hr{
+    height: 2px;
+    background-color: #fff;
+}
+
+#num{
+    background-color: #fff;
+    color: #252525;
+    text-align: center;
+    height: 20%;
+    width: 150px;
+    font-size: 100px;
+    position: absolute;
+    top: 130px;
+    left: 45%;
+}
+
+#btm_section{
+    margin-top: 70px;
+}
+input{
+    display: inline;
+    color: #252525;
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 60%;
+    padding: 7px, 15px;
+    font-size: 50px;
+    height: 80px;
+    width: 120px;
+}
+
+#check{
+    margin: 20px 75%;
+    padding: 5px, 10px;
+    background-color: #fff;
+    font-size: 20px;
+    color: #252525;
+    height: 30px;
+    width: 90px;
+}
+
+#rslt{
+    width: 50%;
+}
+
+#result{
+    font-size: 20px;
+    margin-top: 100px;
+    margin-left: 30%;
+}
+
+#score{
+    font-size: 20px;
+    margin-top: 40px;
+    margin-left: 30%;
+}
+
+#highest{
+    font-size: 20px;
+    margin-top: 12px;
+    margin-left: 30%;
+}
+
+.emoji{
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    font-size: 3rem;
+    animation: celebration 2s linear forwards;
+    z-index: 10000;
+    pointer-events: none;
+}
+
+@keyframes celebration{
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+    0% {opacity: 0;
+    transform: translate(-50%, -50%) scale(0);}
+    50% {opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2);}
+    100% {opacity: 0;
+    transform: translate(-50%, -50%) scale(1);}
+}
